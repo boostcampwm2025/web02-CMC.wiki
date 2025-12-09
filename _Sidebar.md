@@ -1,7 +1,8 @@
-# Web02 그라운드 룰
+# Web02 
 ## [🗓️ 노션](https://www.notion.so/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link)
-## 협업 가이드
-## 코딩 컨벤션
+## 그라운드 룰
+- 협업 가이드
+- 코딩 컨벤션
 
 
 
