@@ -1,4 +1,4 @@
-# Web02 
+# CMC
 ## [🗓️ 노션](https://www.notion.so/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link)
 ## 그라운드 룰
 - 협업 가이드
@@ -7,7 +7,7 @@
 
 
 
-# 주차 별 기록
+## 주차 별 기록
 
 <details>
   <summary>1주차</summary>
