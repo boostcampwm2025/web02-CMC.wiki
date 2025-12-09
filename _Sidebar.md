@@ -8,9 +8,9 @@
   <summary>1주차</summary>
   <ul>
     <li>
-        <a> ⏰ 1주차 DAY1 회의록 </a>
-        <a> ⏰ 1주차 DAY2 회의록 </a>
-        <a> ⏰ 1주차 DAY3 회의록 </a>
+        <a> ⏰ 1주차 DAY1 회의록 </a> <br>
+        <a> ⏰ 1주차 DAY2 회의록 </a> <br>
+        <a> ⏰ 1주차 DAY3 회의록 </a> <br>
     </li>
   </ul>
 </details>
