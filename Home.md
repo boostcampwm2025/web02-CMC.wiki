@@ -28,16 +28,7 @@ CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인�
 - 🎨 **[Figjam 보드](https://www.figma.com/board/INklVDO6dIMFGDE7FX6JHm/GP_web_02?node-id=0-1&p=f&t=71H5fpkiii9inLLO-0)**
 - 🎥 **[Zoom 회의실](https://navercorp.zoom.us/j/92733298935?pwd=T2QYA5P93wdsryO8UUx9syFo7L5ZGs.1#success)**
 
-<br>
 
-## 📚 주요 문서
-
-| 구분 | 링크 |
-|------|------|
-| 📏 팀 문화 | [[팀 문화]] |
-| 🧩 프로젝트 개요 | [[Project Overview]] |
-| ⚙️ 개발 문서 | [[Development]] |
-| 🧠 회고 & 피드백 | [[Retrospective]] |
 
 
 
