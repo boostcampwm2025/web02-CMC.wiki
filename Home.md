@@ -1,11 +1,12 @@
 
-# 📺 CMC Wiki
+# 📺 CoMunCheol Wiki
 
-안녕하세요, 코문철 TV Wiki에 오신 것을 환영해요!
-
+안녕하세요, 코문철 TV입니다. 
 CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인할 수 있어요.
 
-
+<a target="_blank" href="https://lovely-sunstone-c80.notion.site/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link">
+  <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
+</a>
 
 ## 👥 Team Member
 
@@ -20,12 +21,20 @@ CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인�
 
 ## 🔗 Links
 
-
-
 프로젝트에서 자주 사용하는 주요 링크입니다.
 
 - 🎨 **[Figjam 보드](https://www.figma.com/board/INklVDO6dIMFGDE7FX6JHm/GP_web_02?node-id=0-1&p=f&t=71H5fpkiii9inLLO-0)**
 - 🎥 **[Zoom 회의실](https://navercorp.zoom.us/j/92733298935?pwd=T2QYA5P93wdsryO8UUx9syFo7L5ZGs.1#success)**
+
+
+## 📚 주요 문서
+
+| 구분 | 링크 |
+|------|------|
+| 📏 팀 문화 | [[Ground Rule]] |
+| 🧩 프로젝트 개요 | [[Project Overview]] |
+| ⚙️ 개발 문서 | [[Development]] |
+| 🧠 회고 & 피드백 | [[Retrospective]] |
 
 
 
