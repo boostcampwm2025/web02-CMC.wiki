@@ -1,13 +1,12 @@
 # CMC
-## [🗓️ 노션](https://www.notion.so/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link)
-## 그라운드 룰
-- 협업 가이드
-- 코딩 컨벤션
 
+## 🧩 팀 문화
 
+- [그라운드 룰](팀-문화#Ground-Rule)
+- [스케쥴표](팀-문화#Schedule)
+- [컨벤션](팀-문화#Convention)
 
-
-## 주차 별 기록
+## 🧾 주차 별 기록
 
 <details>
   <summary>1주차</summary>
