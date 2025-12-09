@@ -1,10 +1,10 @@
-# CMC
+# [CMC](Home)
 
 ## 🧩 팀 문화
 
-- [그라운드 룰](팀-문화#Ground-Rule)
-- [스케쥴표](팀-문화#Schedule)
-- [컨벤션](팀-문화#Convention)
+- [그라운드 룰](팀-문화#📏-Ground-Rule)
+- [스케쥴표](팀-문화#📅-Schedule)
+- [컨벤션](팀-문화#🤙-Convention)
 
 ## 🧾 주차 별 기록
 
