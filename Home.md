@@ -1,8 +1,8 @@
 
 # 📺 CoMunCheol Wiki
 
-안녕하세요, 코문철 TV입니다. 
-CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인할 수 있어요.
+> 안녕하세요, 코문철 TV이에요! <br>
+> CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인할 수 있어요.
 
 <a target="_blank" href="https://lovely-sunstone-c80.notion.site/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link">
   <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
