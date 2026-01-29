@@ -1,4 +1,4 @@
-## [📺 CoMunCheol TV](Home)
+## [📺코문철](Home)
 
 ### 🧩 팀 문화
 
