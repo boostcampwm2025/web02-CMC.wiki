@@ -1,3 +1,4 @@
+<img alt="image" src="https://github.com/user-attachments/assets/7f37e5c4-7cb2-46a2-9aa4-cbeb0693c522" />
 
 # 📺 CoMunCheol Wiki
 
@@ -5,8 +6,6 @@
 > 이 채널에서 CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인할 수 있어요.
 
 --
-<img alt="image" src="https://github.com/user-attachments/assets/7f37e5c4-7cb2-46a2-9aa4-cbeb0693c522" />
-
 
 ## 👥 Team Member
 
