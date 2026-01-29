@@ -17,7 +17,7 @@
 <a href="https://github.com/HoonDongKang">
 <img width="140" alt="image" src="https://github.com/user-attachments/assets/0d0cbaa8-1bc4-4a6c-a2b7-e6bcf930091d" /><br/>
 <b>Danny</b><br/>
-강동훈
+J003_강동훈
 </a>
 </td>
 
@@ -25,7 +25,7 @@
 <a href="https://github.com/JuJangGwon">
 <img width="140" alt="image" src="https://github.com/user-attachments/assets/4213f7b6-37e5-458b-a4e8-36d6819fa1bb" /><br/>
 <b>Liger</b><br/>
-주장권
+J29_주장권
 </a>
 </td>
 
@@ -33,7 +33,7 @@
 <a href="https://github.com/rhxfkg">
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/00338d1d-0d61-4d00-a344-a013c261e312" /><br/>
 <b>Ricky</b><br/>
-박주형
+J120_박주형
 </a>
 </td>
 
@@ -41,7 +41,7 @@
 <a href="https://github.com/jjjjjinseo">
 <img width="140" alt="image" src="https://github.com/user-attachments/assets/7f378b0f-d915-4baf-a9fe-f502dac0c808" /><br/>
 <b>Leo</b><br/>
-진서연
+J263_진서연
 </a>
 </td>
 
@@ -49,7 +49,7 @@
 <a href="https://github.com/U-S-jun">
 <img width="140" src="https://github.com/user-attachments/assets/30102ce3-0c8b-494f-a497-5dc7f679f2c3" /><br/>
 <b>Steve</b><br/>
-유승준
+J162_유승준
 </a>
 </td>
 </tr>
