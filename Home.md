@@ -5,6 +5,8 @@
 > 이 채널에서 CMC 팀의 개발 기록과 문서, 진행 상황을 모두 이곳에서 확인할 수 있어요.
 
 ---
+<img width="735" height="245" alt="image" src="https://github.com/user-attachments/assets/d87a1c90-ec60-42d5-a774-de6d5d23282d" />
+
 
 <img width="2947" height="480" alt="image" src="https://github.com/user-attachments/assets/aad8cba3-658d-4755-8441-6a68b29b3cca" />
 
