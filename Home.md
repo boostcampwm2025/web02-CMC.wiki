@@ -1,7 +1,5 @@
 <img alt="image" src="https://github.com/user-attachments/assets/7f37e5c4-7cb2-46a2-9aa4-cbeb0693c522" />
 
-![generated_video4-ezgif com-cut](https://github.com/user-attachments/assets/e637e7f0-e232-48f0-9dda-b85ad4e55555)
-
 # 📺 CoMunCheol Wiki
 
 > 안녕하세요, 코문철 TV이에요! <br>
