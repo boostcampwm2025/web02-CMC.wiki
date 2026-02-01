@@ -1,5 +1,11 @@
 <img alt="image" src="https://github.com/user-attachments/assets/7f37e5c4-7cb2-46a2-9aa4-cbeb0693c522" />
 
+<div align="center">
+
+## 🥊 [바로 배틀하러 가기](http://xn--z92bu5co4ljlf2xdq6g.xn--oi2b61z32a.xn--3e0b707e/)
+
+</div align="center">
+
 # 📺 CoMunCheol Wiki
 
 > 안녕하세요, 코문철 TV이에요! <br>
@@ -8,8 +14,6 @@
 --
 
 ## 👥 Team Member
-
-
 
 <table align="center">
 <tr>
@@ -25,7 +29,7 @@ J003_강동훈
 <a href="https://github.com/JuJangGwon">
 <img width="140" alt="image" src="https://github.com/user-attachments/assets/4213f7b6-37e5-458b-a4e8-36d6819fa1bb" /><br/>
 <b>Liger</b><br/>
-J29_주장권
+J259_주장권
 </a>
 </td>
 
@@ -55,20 +59,41 @@ J162_유승준
 </tr>
 </table>
 
-
-
 <br>
 
-## 🔗 Links
+## 🔗 위키 둘러보기
 
-프로젝트에서 자주 사용하는 주요 링크에요, 구독 해주세요!
+> 코문철 서비스의 위키는 다음과 같이 구성되어 있어요!
 
-- 📑 [Figjam 보드](https://www.figma.com/board/INklVDO6dIMFGDE7FX6JHm/GP_web_02?node-id=0-1&p=f&t=71H5fpkiii9inLLO-0)
-- 🎨 [Figma 디자인](https://www.figma.com/make/1Kg12JVkemIP3ohpHNhmlN/Code-Review-Battle-Arena?node-id=0-1&p=f&t=CqlwiIfH7QntiBeF-0)
-- 📜 [Notion](https://lovely-sunstone-c80.notion.site/_CMC-2c3d7ffb4ba480379528e755f9d2a493?source=copy_link)
-- 🎥 [Zoom 회의실](https://navercorp.zoom.us/j/92733298935?pwd=T2QYA5P93wdsryO8UUx9syFo7L5ZGs.1#success)
+### 🧩 팀 문화
 
+👉 [팀 문화 보러 가기](https://github.com/boostcampwm2025/web02-CMC/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
+우리 팀은 어떻게 협업하고, 어떻게 소통할 지 결정된 내용들이 담겨 있어요.
 
+### 🎮 코문철 소개
 
+👉 [코문철 소개](https://github.com/boostcampwm2025/web02-CMC/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94)
 
+“왜 코문철인가요?”에서 시작해서 이 프로젝트가 제공하고 싶은 서비스가 무엇인지,
+코문철에 대한 모든 내용들이 담겨져 있어요.
+
+### 🧾 스프린트 기록
+
+👉 [스프린트 기록](https://github.com/boostcampwm2025/web02-CMC/wiki/12%EC%9B%94-08%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+매일매일 회의를 통해 결정된 모든 내용들이 정리되어 있어요.
+
+### 🔊 유저 테스트
+
+👉 [유저 테스트 정리]()
+
+매주 우리 팀이 다른 유저들에게 보여주고 싶었던 코문철 서비스들과
+유저들을 통해 받은 피드백이 정리되어 있어요.
+
+### 📖 팀 위키
+
+👉 [팀 위키]()
+
+마주하였던 어려운 문제들과
+개발을 통해 어떻게 해결했는 지에 대해 담겨있어요.
