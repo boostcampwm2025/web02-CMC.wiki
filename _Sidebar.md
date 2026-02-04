@@ -94,3 +94,4 @@
 ### 📖 팀 위키
 - 💾 [Private Subnet에 DB 서버 설치기](Private-Subnet에-DB-서버-설치기)
 - 🚨 [프론트엔드 에러 핸들링 전략 도입해보기](https://github.com/boostcampwm2025/web02-CMC/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81-%EC%A0%84%EB%9E%B5-%EB%8F%84%EC%9E%85%ED%95%B4%EB%B3%B4%EA%B8%B0)
+- 🥵 [게임 플레이 중 소켓에 대한 장애는 어떻게 처리해야 할까?](클라이언트에서 소켓에서 문제가 생기면 어떻게 해야 할까?)
