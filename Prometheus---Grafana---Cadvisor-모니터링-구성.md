@@ -18,8 +18,8 @@ Cadvisor는 (Container Advisor)로 컨테이너에서 실행되는 애플리케�
 
 - **Prometheus**가 아래 타깃을 5초 주기로 스크레이핑
     - backend:3000/metrics (NestJS + prom-client)
-    - [[cadvisor (line 8080)](https://file+.vscode-resource.vscode-cdn.net/Users/steve/.vscode/extensions/openai.chatgpt-0.4.67-darwin-arm64/webview/#)](https://file+.vscode-resource.vscode-cdn.net/Users/steve/.vscode/extensions/openai.chatgpt-0.4.67-darwin-arm64/webview/#) (컨테이너 리소스)
-    - [[prometheus (line 9090)](https://file+.vscode-resource.vscode-cdn.net/Users/steve/.vscode/extensions/openai.chatgpt-0.4.67-darwin-arm64/webview/#)](https://file+.vscode-resource.vscode-cdn.net/Users/steve/.vscode/extensions/openai.chatgpt-0.4.67-darwin-arm64/webview/#) (자기 자신)
+    - cadvisor (line 8080) (컨테이너 리소스)
+    - prometheus (line 9090)(자기 자신)
 - **Grafana**는 프로비저닝으로 데이터소스/대시보드를 자동 로딩
     - 데이터소스: Prometheus
     - 대시보드: HTTP REST, Socket Events, System & Containers
