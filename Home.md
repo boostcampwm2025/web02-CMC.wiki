@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## 🥊 [바로 배틀하러 가기](http://xn--z92bu5co4ljlf2xdq6g.xn--oi2b61z32a.xn--3e0b707e/)
+## 🥊 [바로 배틀하러 가기](https://5yii1ap713732.edge.naverncp.com)
 
 </div align="center">
 
