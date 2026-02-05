@@ -1,4 +1,4 @@
-<img width="1351" height="811" alt="image" src="https://github.com/user-attachments/assets/1507b7bd-f559-4b70-a607-1aa2652b6e7a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1507b7bd-f559-4b70-a607-1aa2652b6e7a" />
 
 ### Prometheus
 
@@ -50,7 +50,7 @@ Cadvisor는 (Container Advisor)로 컨테이너에서 실행되는 애플리케�
 
 ## Grafana 대시보드 상세 설명
 
-<img width="1508" height="1082" alt="image" src="https://github.com/user-attachments/assets/392645a3-176d-485b-bf3e-bca88cc3b04a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/392645a3-176d-485b-bf3e-bca88cc3b04a" />
 
 ### 1) System & Containers
 
