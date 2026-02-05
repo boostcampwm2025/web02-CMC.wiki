@@ -99,3 +99,4 @@
 - 📈 [성능 측정 세팅](https://github.com/boostcampwm2025/web02-CMC/wiki/%EC%84%B1%EB%8A%A5-%EC%B8%A1%EC%A0%95-%EC%84%B8%ED%8C%85)
 - 🏷️ [도커 태깅 자동화](Docker-태깅-자동화)
 - 📁 [NestJS 패키지 구조](NestJS-패키지-구조)
+- 📀 [Object Storage + CDN으로 정적파일 서빙하기](Object-Storage+CDN으로-정적파일-서빙하기)
