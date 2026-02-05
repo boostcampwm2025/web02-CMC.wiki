@@ -97,3 +97,4 @@
 - 🥵 [게임 플레이 중 소켓에 대한 장애는 어떻게 처리해야 할까?](https://github.com/boostcampwm2025/web02-CMC/wiki/%EA%B2%8C%EC%9E%84-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A4%91-%EC%86%8C%EC%BC%93%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9E%A5%EC%95%A0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%B2%98%EB%A6%AC%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 - 🖥️ [Prometheus + Grafana + Cadvisor 모니터링 구성](https://github.com/boostcampwm2025/web02-CMC/wiki/Prometheus---Grafana---Cadvisor-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%84%B1)
 - 📈 [성능 측정 세팅](https://github.com/boostcampwm2025/web02-CMC/wiki/%EC%84%B1%EB%8A%A5-%EC%B8%A1%EC%A0%95-%EC%84%B8%ED%8C%85)
+- 🏷️ [도커 태깅 자동화](Docker-태깅-자동화)
