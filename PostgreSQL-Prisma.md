@@ -339,5 +339,4 @@ PostgreSQL은 객체관계형(ORDBMS)로 객체지향 프로그래밍의 개념�
 
 3. 만약에 스키마에 변경이 생긴다면 migration에 기록해야 한다.
    1. `npx prisma migrate dev --name 변경이름` 을 통해 스키마 변경을 migration에 저장해야 한다.
-   2. 그리고 해당 내용은 배포될 때 CD에서 `npx prisma migrate deploy`를 통해 DB 서버에 적용될 것이다
-[text](url)
+   2. 그리고 해당 내용은 배포될 때 CD에서 `npx prisma migrate deploy`를 통해 DB 서버에 적용될 것이다.
