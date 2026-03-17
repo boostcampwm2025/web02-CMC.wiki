@@ -73,7 +73,7 @@ J162_유승준
 
 ### 🎮 코문철 소개
 
-👉 [코문철 소개](https://github.com/boostcampwm2025/web02-CMC/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94)
+👉 [코문철 소개](https://github.com/boostcampwm2025/web02-CMC/wiki/%EC%99%9C-%EC%BD%94%EB%AC%B8%EC%B2%A0%EC%9D%B8%EA%B0%80%EC%9A%94)
 
 “왜 코문철인가요?”에서 시작해서 이 프로젝트가 제공하고 싶은 서비스가 무엇인지,
 코문철에 대한 모든 내용들이 담겨져 있어요.
